@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ponnani Restaurant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>Ponnani Restaurant</h1>
+  <p>Authentic Kerala Flavours with a Global Touch</p>
+  <button onclick="scrollToMenu()">Explore Menu</button>
+</header>
+
+<nav>
+  <button onclick="filterMenu('all')">All</button>
+  <button onclick="filterMenu('kerala')">Kerala</button>
+  <button onclick="filterMenu('indian')">Indian</button>
+  <button onclick="filterMenu('international')">International</button>
+</nav>
+
+<section id="menu">
+  <h2>Our Menu</h2>
+
+  <div class="card kerala">
+    <img src="https://source.unsplash.com/400x300/?biryani">
+    <h3>Malabar Biryani</h3>
+    <p>₹220</p>
+  </div>
+
+  <div class="card kerala">
+    <img src="https://source.unsplash.com/400x300/?appam">
+    <h3>Appam & Stew</h3>
+    <p>₹180</p>
+  </div>
+
+  <div class="card indian">
+    <img src="https://source.unsplash.com/400x300/?butter-chicken">
+    <h3>Butter Chicken</h3>
+    <p>₹250</p>
+  </div>
+
+  <div class="card international">
+    <img src="https://source.unsplash.com/400x300/?pasta">
+    <h3>Pasta Alfredo</h3>
+    <p>₹230</p>
+  </div>
+
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <img src="https://source.unsplash.com/300x200/?kerala-food">
+  <img src="https://source.unsplash.com/300x200/?restaurant">
+  <img src="https://source.unsplash.com/300x200/?indian-food">
+</section>
+
+<section id="reservation">
+  <h2>Book a Table</h2>
+  <form onsubmit="bookTable(event)">
+    <input type="text" placeholder="Name" required>
+    <input type="date" required>
+    <input type="number" placeholder="Guests" required>
+    <button type="submit">Reserve</button>
+  </form>
+  <p id="msg"></p>
+</section>
+
+<a class="whatsapp" href="https://wa.me/91XXXXXXXXXX" target="_blank">
+  Chat on WhatsApp
+</a>
+
+<footer>
+  <p>We serve authentic Kerala and global cuisine.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
